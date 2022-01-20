@@ -1,1 +1,1 @@
-# r
+# [r](https://github.com/sinisa632/taj-r/wiki)
