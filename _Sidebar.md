@@ -1,5 +1,5 @@
 
-* [taj-t](https://github.com/sinisa632/taj-t)
-* [taj-n](https://github.com/sinisa632/taj-n)
-* [taj-p](https://github.com/sinisa632/taj-p)
-* [taj-s](https://github.com/sinisa632/taj-s)
+* [taj-t](https://github.com/sinisa632/taj-t/wiki)
+* [taj-n](https://github.com/sinisa632/taj-n/wiki)
+* [taj-p](https://github.com/sinisa632/taj-p/wiki)
+* [taj-s](https://github.com/sinisa632/taj-s/wiki)
