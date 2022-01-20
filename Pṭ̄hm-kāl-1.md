@@ -54,6 +54,6 @@ nı [[reìm]] ræk nận phracêā thrng [[nermit]] s̄r̂āng f̂ā læa p̄hæ
 
 29 phracêā trạs̄ ẁā"dūt̄heid reā h̄ı̂ brrdā t̂n p̄hạk thī̀ [[mī mel̆d]] sụ̀ng xyū̀ thạ̀w phụ̄̂n p̄hæ̀ndin lok læa brrdā [[t̂nmị̂]] sụ̀ng mī mel̆d nı p̄hl kæ̀ cêā h̄ı̂ pĕn xāh̄ār kæ̀ cêā 
 
-30 s̄ảh̄rạb brrdā s̄ạtw̒ p̀ā bn p̄hæ̀ndin lok brrdā nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ leụ̄̂xykhlān thī̀ mī chīwit bn p̄hæ̀ndin lok reā h̄ı̂ brrdā phụ̄ch p̄hạk k̄heīyw s̄d pĕn xāh̄ār" k̆ pĕn dạngnận 
+[30](https://cutt.ly/th000101030) s̄ảh̄rạb brrdā s̄ạtw̒ p̀ā bn p̄hæ̀ndin lok brrdā nk nı xākāṣ̄ læa brrdā s̄ạtw̒ thī̀ leụ̄̂xykhlān thī̀ mī chīwit bn p̄hæ̀ndin lok reā h̄ı̂ brrdā phụ̄ch p̄hạk k̄heīyw s̄d pĕn xāh̄ār" k̆ pĕn dạngnận 
 
 31 phracêā thxdphranetr brrdā s̄ìng thī̀ phraxngkh̒ dị̂ thrng s̄r̂āng læa dūt̄heid pĕn s̄ìng thī̀ dī yìng nạk mī welā yĕn læa welā chêā pĕn wạn thī̀ h̄k
