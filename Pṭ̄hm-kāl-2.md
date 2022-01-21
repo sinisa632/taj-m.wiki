@@ -14,7 +14,7 @@ dạngnī̂ f̂ā læa p̄hæ̀ndin lok læa brrdā briwār k̆ t̄hūk s̄r̂ā
 
 7 phra ye ḥo wāh̄̒ phracêā thrng pận [[mnus̄ʹy̒]] d̂wy p̄hngkhlī din thrng rabāy [[lmprāṇ]] h̄æ̀ng chīwit k̄hêā thāng [[cmūk]] k̄hxng k̄heā læa [[mnus̄ʹy̒]] cụng keid pĕn cit wiỵỵāṇ [[mī]] chīwit xyū̀ 
 
-8 phra ye ḥo wāh̄̒ phracêā thrng plūk s̄wn h̄æ̀ng h̄nụ̀ng wị̂ nı xeden thāng thiṣ̄ tawạnxxk læa phraxngkh̒ dị̂ thrng h̄ı̂ [[[mnus̄ʹy̒]] sụ̀ng phraxngkh̒ dị̂ thrng pận [[mā]] nận xāṣ̄ạy xyū̀ thī̀ nạ̀n 
+8 phra ye ḥo wāh̄̒ phracêā thrng plūk s̄wn h̄æ̀ng h̄nụ̀ng wị̂ nı xeden thāng thiṣ̄ tawạnxxk læa phraxngkh̒ dị̂ thrng h̄ı̂ [[mnus̄ʹy̒]] sụ̀ng phraxngkh̒ dị̂ thrng pận [[mā]] nận xāṣ̄ạy xyū̀ thī̀ nạ̀n 
 
 9 læ̂w phra ye ḥo wāh̄̒ phracêā thrng h̄ı̂ brrdā [[t̂nmị̂]] thī̀ [[ngām]] ǹā dū læa thī̀ [[h̄emāa]] s̄ảh̄rạb pĕn xāh̄ār ngxk k̄hụ̂n bn p̄hæ̀ndin lok [[mī t̂nmị̂]] h̄æ̀ng chīwit xyū̀ [[th̀āmklāng]] s̄wn d̂wy læa [[mī t̂nmị̂]] h̄æ̀ng [[khwām]] rū̂ dī læa rū̂ chạ̀w 
 
